@@ -100,18 +100,18 @@
   {
     "n": 4,
     "stato": "in-preparazione",
-    "data": "2026-12-15",
-    "data_txt": "Metà dicembre 2026",
-    "giorno": "Metà dicembre 2026",
+    "data": "2026-12-17",
+    "data_txt": "17 dicembre 2026",
+    "giorno": "Giovedì 17 dicembre 2026",
     "titolo": "In preparazione",
-    "sottotitolo": "Data, luogo e ospiti in arrivo",
+    "sottotitolo": "Luogo e ospiti in arrivo",
     "luogo": "",
     "luogo_esteso": "Un locale del centro storico dell'Aquila",
-    "sintesi": "L'ultimo Aperitivo dell'Innovazione del 2026. Data, luogo e ospiti saranno annunciati a breve.",
+    "sintesi": "L'ultimo Aperitivo dell'Innovazione del 2026 è giovedì 17 dicembre. Luogo e ospiti saranno annunciati a breve.",
     "badge": "In preparazione",
     "ospiti": [],
     "llms": [
-      "L'ultimo Inno Talks del 2026 è in preparazione per metà dicembre all'Aquila. Data, luogo e ospiti saranno annunciati su https://inno99.it/inno-talks/4/"
+      "L'ultimo Inno Talks del 2026 si terrà giovedì 17 dicembre all'Aquila. Il programma è in preparazione e luogo, orario e ospiti saranno annunciati su https://inno99.it/inno-talks/4/"
     ]
   }
 ]
