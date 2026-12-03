@@ -203,7 +203,9 @@ def voce_menu_evento(e, attivo):
         tag = '<span class="mev-tag">Com\'è andata</span>'
         cls = "mev"
     elif e["stato"] == "prossimo":
-        media = f'<img src="{a(e["img"])}" alt="" width="{e["img_w"]}" height="{e["img_h"]}" loading="lazy" />'
+        # senza foto (luogo ancora da definire) si usa il burst, come per le serate in preparazione
+        media = (f'<img src="{a(e["img"])}" alt="" width="{e["img_w"]}" height="{e["img_h"]}" loading="lazy" />'
+                 if e.get("img") else f'<span class="mev-soon">{burst()}</span>')
         tag = '<span class="mev-tag next">Prossima serata</span>'
         cls = "mev is-next"
     else:
@@ -358,7 +360,8 @@ def talk_card(e):
         go = "Com'è andata"
         cls = "talk-card tilt"
     elif e["stato"] == "prossimo":
-        media = f'<img src="{a(e["img"])}" alt="{a(e["img_alt"])}" width="{e["img_w"]}" height="{e["img_h"]}" loading="lazy" />'
+        media = (f'<img src="{a(e["img"])}" alt="{a(e["img_alt"])}" width="{e["img_w"]}" height="{e["img_h"]}" loading="lazy" />'
+                 if e.get("img") else f'<span class="tc-soon">{burst()}</span>')
         stato = f'<span class="tc-state next"><span class="pulse-dot"></span> {t(e["badge"])}</span>'
         go = "Scopri la serata"
         cls = "talk-card tilt is-next"
@@ -577,7 +580,10 @@ def comp_prossimo(meta, args):
     g, m = int(e["data"][8:10]), MESI_BREVI[int(e["data"][5:7]) - 1]
     oggetto = f"Inno Talks #{e['n']} · prenotazione"
     extra = f'<li>{icona("calice")}{t(e["extra"])}</li>' if e.get("extra") else ""
-    media = f'<img src="{a(e["img"])}" alt="" width="{e["img_w"]}" height="{e["img_h"]}" loading="lazy" />'
+    if e.get("img"):
+        media = f'<img src="{a(e["img"])}" alt="" width="{e["img_w"]}" height="{e["img_h"]}" loading="lazy" />'
+    else:
+        media = f'<span class="ne-soon">{burst()}</span>'
     if e.get("img_q"):
         # su schermi larghi il riquadro è quasi quadrato: si usa la versione quadrata dell'immagine
         media = (f'<picture><source media="(min-width: 981px)" srcset="{a(e["img_q"])}" width="1100" height="1100" />'

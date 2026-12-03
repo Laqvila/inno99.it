@@ -4,40 +4,84 @@
   "path": "/inno-talks/4/",
   "nav": "talks",
   "evento": 4,
-  "priorita": 0.8,
-  "title": "Inno Talks #4 · Giovedì 17 dicembre 2026 | Inno99",
-  "description": "L'ultimo Aperitivo dell'Innovazione del 2026 è giovedì 17 dicembre all'Aquila. Il programma è in preparazione, con luogo e ospiti in arrivo.",
+  "priorita": 0.9,
+  "title": "Inno Talks #4 · 18 dicembre con Marco Maria Gentile | Inno99",
+  "description": "Venerdì 18 dicembre 2026 alle 18:30 all'Aquila l'ultimo Aperitivo dell'Innovazione dell'anno. Ospite Marco Maria Gentile, con una lunga carriera nel settore farmaceutico, insieme a un'impresa del Tecnopolo d'Abruzzo e all'intermezzo di Marco Pace.",
   "og_image": "/img/inno-talks-3/og-inno-talks-3-serata.jpg",
   "og_w": 1200,
   "og_h": 630,
   "og_alt": "La Sala Rivera di Palazzo Fibbioni piena di pubblico durante Inno Talks #3",
-  "crumbs": [["Inno Talks", "/inno-talks/"], ["#4 · 17 dicembre", null]]
+  "crumbs": [["Inno Talks", "/inno-talks/"], ["#4 · Con Marco Maria Gentile", null]],
+  "jsonld": [
+    {
+      "@type": "Event",
+      "@id": "https://inno99.it/inno-talks/4/#evento",
+      "name": "Inno Talks #4 · Con Marco Maria Gentile",
+      "description": "L'ultimo Aperitivo dell'Innovazione del 2026 di Inno99 all'Aquila. Ospite Marco Maria Gentile, con una lunga carriera nel settore farmaceutico. Interviene un'impresa del Tecnopolo d'Abruzzo, segue l'intermezzo poetico-letterario di Marco Pace e conduce Mirko Rocci.",
+      "startDate": "2026-12-18T18:30:00+01:00",
+      "endDate": "2026-12-18",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "L'Aquila",
+        "address": { "@type": "PostalAddress", "addressLocality": "L'Aquila", "addressRegion": "AQ", "addressCountry": "IT" }
+      },
+      "image": ["https://inno99.it/img/inno-talks-3/og-inno-talks-3-serata.jpg"],
+      "organizer": { "@id": "https://inno99.it/#innovalley" },
+      "performer": [
+        { "@type": "Person", "name": "Marco Maria Gentile" },
+        { "@type": "Person", "name": "Mirko Rocci", "url": "https://mirkorocci.it/" },
+        { "@type": "Person", "name": "Marco Pace" }
+      ],
+      "sponsor": { "@type": "Organization", "name": "Synergie Italia", "url": "https://www.synergie-italia.it" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/LimitedAvailability", "validFrom": "2026-12-03", "url": "https://inno99.it/inno-talks/4/" },
+      "url": "https://inno99.it/inno-talks/4/"
+    }
+  ]
 }
 -->
 <section class="page-hero">
   <div class="ph-deco" aria-hidden="true">{{burst}}</div>
   <div class="container">
     {{crumbs}}
-    <span class="kicker">Inno Talks #4 · Giovedì 17 dicembre 2026</span>
-    <h1>L'ultima serata dell'anno è il <span class="grad">17 dicembre</span></h1>
-    <p class="ph-lead">Il quarto Aperitivo dell'Innovazione chiude il 2026 giovedì 17 dicembre. Il programma è in preparazione. Luogo, orario e ospiti saranno annunciati qui, sui canali di Innovalley e sulla stampa.</p>
+    <span class="kicker">Inno Talks #4 · Venerdì 18 dicembre 2026 · ore 18:30</span>
+    <h1>La serata di chiusura con <span class="grad">Marco Maria Gentile</span></h1>
+    <p class="ph-sub">Il titolo della serata sarà annunciato a breve</p>
     <div class="ph-meta">
-      <span class="chip-info hot"><span class="pulse-dot"></span> In preparazione</span>
-      <span class="chip-info">{{icona n=calendario}} Giovedì 17 dicembre 2026</span>
-      <span class="chip-info">{{icona n=luogo}} Nel centro storico dell'Aquila</span>
+      <span class="chip-info">{{icona n=luogo}} L'Aquila · luogo in via di definizione</span>
+      <span class="chip-info hot">{{icona n=calice}} Ingresso gratuito · posti limitati</span>
+    </div>
+    {{countdown n=4}}
+    <div class="ph-cta">
+      <a class="btn btn-glow" href="mailto:eventi@inno-valley.it?subject=Inno%20Talks%20%234%20%C2%B7%20prenotazione">{{icona n=mail}} Prenota il posto</a>
+      <a class="btn btn-ghost" href="#programma">Il programma</a>
     </div>
   </div>
 </section>
 
-<section class="section flush-top">
+<section class="section" id="programma">
   <div class="container">
-    <div class="soon-card reveal">
-      <div class="soon-burst">{{burst}}</div>
-      <h2>Stiamo preparando il programma<span class="dots"></span></h2>
-      <p>Intanto segna la data. Vuoi sapere per primo dove si terrà e chi saranno gli ospiti? Scrivici e ti avvisiamo appena il programma sarà ufficiale. L'ingresso resta gratuito, con posti limitati.</p>
-      <div class="ph-cta">
-        <a class="btn btn-lg btn-glow" href="mailto:eventi@inno-valley.it?subject=Inno%20Talks%20%234%20%C2%B7%20avvisami">{{icona n=mail}} Avvisami</a>
-        <a class="btn btn-lg btn-ghost" href="tel:+393288295361">{{icona n=telefono}} 328 82 95 361</a>
+    <div class="split top">
+      <div class="reveal">
+        <span class="kicker">La serata</span>
+        <h2 class="sec-title">L'ultimo aperitivo <span class="grad">dell'anno</span></h2>
+        <div class="prose">
+          <p>Il quarto Aperitivo dell'Innovazione chiude il 2026 di Inno99. Venerdì 18 dicembre alle 18:30 l'ospite è <strong>Marco Maria Gentile</strong>, che ha lavorato per molti anni nel settore farmaceutico. Il titolo della serata e il luogo saranno annunciati a breve.</p>
+          <p>Accanto a lui interverrà un'impresa insediata nel Tecnopolo d'Abruzzo, che racconterà la propria attività. A moderare la serata, come sempre, sarà <strong>Mirko Rocci</strong>, ideatore e curatore di Inno99, che lascerà spazio anche alle domande del pubblico.</p>
+          <p>Torna anche <strong>Marco Pace</strong>, con l'intermezzo poetico-letterario che ha debuttato il 19 novembre a Palazzo Fibbioni. Al termine c'è l'Aperitivo dell'Innovazione, il momento in cui ospiti e pubblico si mescolano e continuano la conversazione davanti a un calice.</p>
+        </div>
+      </div>
+      <div class="program reveal">
+        <h2 class="lineup-title">Il programma</h2>
+        <ol class="program-list one">
+          <li><b>Apertura · ore 18:30</b><span>Mirko Rocci, ideatore di Inno99, introduce e modera la serata</span></li>
+          <li class="is-key"><b>Marco Maria Gentile</b><span>Una lunga carriera nel settore farmaceutico. Il titolo dell'intervento sarà annunciato a breve</span></li>
+          <li><b>Un'impresa del Tecnopolo d'Abruzzo</b><span>Racconta la propria attività e il percorso che l'ha portata fin qui</span></li>
+          <li><b>Intermezzo poetico-letterario</b><span>Marco Pace</span></li>
+          <li><b>L'Aperitivo dell'Innovazione</b><span>Ospiti e pubblico insieme, davanti a un calice</span></li>
+        </ol>
+        <p class="program-note">L'ingresso è gratuito e i posti sono limitati. Prenota scrivendo a <a href="mailto:eventi@inno-valley.it?subject=Inno%20Talks%20%234%20%C2%B7%20prenotazione">eventi@inno-valley.it</a> o chiamando il <a href="tel:+393288295361">328 82 95 361</a>.</p>
       </div>
     </div>
   </div>
@@ -72,6 +116,12 @@
         <a class="link-arrow" href="/inno-talks/1/">Com'è andata <span>→</span></a>
       </article>
     </div>
+  </div>
+</section>
+
+<section class="section" id="app">
+  <div class="container">
+    {{app}}
   </div>
 </section>
 

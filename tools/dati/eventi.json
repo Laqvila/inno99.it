@@ -99,19 +99,27 @@
   },
   {
     "n": 4,
-    "stato": "in-preparazione",
-    "data": "2026-12-17",
-    "data_txt": "17 dicembre 2026",
-    "giorno": "Giovedì 17 dicembre 2026",
-    "titolo": "In preparazione",
-    "sottotitolo": "Luogo e ospiti in arrivo",
+    "stato": "prossimo",
+    "data": "2026-12-18",
+    "ora": "18:30",
+    "inizio": "2026-12-18T18:30:00+01:00",
+    "data_txt": "18 dicembre 2026",
+    "giorno": "Venerdì 18 dicembre 2026",
+    "titolo": "Con Marco Maria Gentile",
+    "sottotitolo": "La serata che chiude il 2026, con il titolo in arrivo",
     "luogo": "",
-    "luogo_esteso": "Un locale del centro storico dell'Aquila",
-    "sintesi": "L'ultimo Aperitivo dell'Innovazione del 2026 è giovedì 17 dicembre. Luogo e ospiti saranno annunciati a breve.",
-    "badge": "In preparazione",
-    "ospiti": [],
+    "luogo_esteso": "Luogo in via di definizione",
+    "sintesi": "Marco Maria Gentile, con una lunga carriera nel settore farmaceutico, è l'ospite dell'ultimo Aperitivo dell'Innovazione del 2026. Con lui un'impresa del Tecnopolo d'Abruzzo e l'intermezzo poetico-letterario di Marco Pace.",
+    "badge": "Prossima serata",
+    "ospiti": [
+      "Marco Maria Gentile",
+      "Marco Pace"
+    ],
+    "extra": "Ingresso gratuito, posti limitati",
     "llms": [
-      "L'ultimo Inno Talks del 2026 si terrà giovedì 17 dicembre all'Aquila. Il programma è in preparazione e luogo, orario e ospiti saranno annunciati su https://inno99.it/inno-talks/4/"
+      "Ospite della serata di chiusura del 2026 è Marco Maria Gentile, che ha lavorato per molti anni nel settore farmaceutico. Il titolo della serata sarà annunciato più avanti.",
+      "Interverrà anche un'impresa del Tecnopolo d'Abruzzo. Torna l'intermezzo poetico-letterario di Marco Pace e la conduzione è di Mirko Rocci.",
+      "Il luogo è in via di definizione. Ingresso gratuito con posti limitati, prenotazioni a eventi@inno-valley.it o al 328 82 95 361. Aggiornamenti su https://inno99.it/inno-talks/4/"
     ]
   }
 ]

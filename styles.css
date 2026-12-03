@@ -676,6 +676,8 @@ a.p-logo:hover{color:var(--text)}
 .ne-media{position:relative;display:block;min-height:420px;overflow:hidden}
 .ne-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
 .ne-media picture{position:absolute;inset:0}
+.ne-soon{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,rgba(242,147,63,.3),transparent 62%),radial-gradient(circle at 80% 90%,rgba(194,65,143,.22),transparent 55%),#0b0f16}
+.ne-soon .burst-svg{width:46%;max-width:300px;animation:spin 30s linear infinite;filter:drop-shadow(0 0 26px rgba(242,147,63,.45))}
 .next-ev:hover .ne-media>img,.next-ev:hover .ne-media>picture img{transform:scale(1.05)}
 .ne-media::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent 60%,rgba(14,18,27,.6)),linear-gradient(0deg,rgba(10,13,19,.35),transparent 40%)}
 .ne-date{position:absolute;left:22px;top:22px;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;width:80px;height:88px;border-radius:18px;background:var(--grad);color:#fff;box-shadow:0 16px 34px -12px rgba(224,105,31,.85)}
