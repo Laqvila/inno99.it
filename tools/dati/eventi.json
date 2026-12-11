@@ -105,21 +105,66 @@
     "inizio": "2026-12-18T18:30:00+01:00",
     "data_txt": "18 dicembre 2026",
     "giorno": "Venerdì 18 dicembre 2026",
-    "titolo": "Con Marco Maria Gentile",
-    "sottotitolo": "La serata che chiude il 2026, con il titolo in arrivo",
-    "luogo": "",
-    "luogo_esteso": "Luogo in via di definizione",
-    "sintesi": "Marco Maria Gentile, con una lunga carriera nel settore farmaceutico, è l'ospite dell'ultimo Aperitivo dell'Innovazione del 2026. Con lui un'impresa del Tecnopolo d'Abruzzo e l'intermezzo poetico-letterario di Marco Pace.",
+    "titolo": "La serata di chiusura",
+    "sottotitolo": "Con Marco Maria Gentile, un'impresa del Tecnopolo e l'intermezzo di Marco Pace",
+    "luogo": "Public Enemy",
+    "luogo_esteso": "Public Enemy, via Garibaldi 27",
+    "sintesi": "Marco Maria Gentile, con oltre 35 anni nell'industria farmaceutica, è l'ospite dell'ultimo Aperitivo dell'Innovazione del 2026. Con lui un'impresa del Tecnopolo d'Abruzzo e l'intermezzo poetico-letterario di Marco Pace. L'aperitivo è offerto.",
     "badge": "Prossima serata",
     "ospiti": [
       "Marco Maria Gentile",
+      "Roberto Romanelli",
       "Marco Pace"
     ],
-    "extra": "Ingresso gratuito, posti limitati",
+    "extra": "Al termine l'aperitivo offerto al Public Enemy",
     "llms": [
-      "Ospite della serata di chiusura del 2026 è Marco Maria Gentile, che ha lavorato per molti anni nel settore farmaceutico. Il titolo della serata sarà annunciato più avanti.",
-      "Interverrà anche un'impresa del Tecnopolo d'Abruzzo. Torna l'intermezzo poetico-letterario di Marco Pace e la conduzione è di Mirko Rocci.",
-      "Il luogo è in via di definizione. Ingresso gratuito con posti limitati, prenotazioni a eventi@inno-valley.it o al 328 82 95 361. Aggiornamenti su https://inno99.it/inno-talks/4/"
+      "Venerdì 18 dicembre 2026 alle 18:30 al Public Enemy, via Garibaldi 27, nel centro storico dell'Aquila. È la serata di chiusura del 2026 e il titolo sarà annunciato più avanti.",
+      "Ospite speciale Marco Maria Gentile, con oltre 35 anni di esperienza nell'industria farmaceutica. Interverrà anche un'impresa del Tecnopolo d'Abruzzo.",
+      "Saluti istituzionali di Roberto Romanelli, direttore generale del Tecnopolo d'Abruzzo. Invitati il sindaco dell'Aquila Pierluigi Biondi e l'assessore regionale alla Cultura Roberto Santangelo.",
+      "Torna l'intermezzo poetico-letterario di Marco Pace. Conduzione e moderazione di Mirko Rocci.",
+      "Al termine l'Aperitivo dell'Innovazione, offerto, al Public Enemy. Ingresso gratuito fino a esaurimento posti, prenotazione gradita a eventi@inno-valley.it o al 328 82 95 361. Locandina su https://inno99.it/inno-talks/4/#locandina"
+    ],
+    "img": "/img/inno-talks-4/serata-di-chiusura.jpg",
+    "img_w": 1600,
+    "img_h": 900,
+    "img_alt": "La locandina di Inno Talks #4, La serata di chiusura, venerdì 18 dicembre 2026 al Public Enemy",
+    "slides": [
+      {
+        "img": "/img/inno-talks-4-locandina-v1.webp",
+        "w": 1200,
+        "h": 1600,
+        "fit": "contain",
+        "alt": "La locandina di Inno Talks #4, La serata di chiusura, venerdì 18 dicembre 2026 al Public Enemy",
+        "titolo": "La locandina",
+        "testo": "Scaricala dalla pagina della serata."
+      },
+      {
+        "img": "/img/inno-talks-4/marco-maria-gentile.jpg",
+        "w": 600,
+        "h": 600,
+        "fit": "persona",
+        "alt": "Marco Maria Gentile, ospite speciale di Inno Talks #4",
+        "titolo": "Marco Maria Gentile",
+        "testo": "L'ospite speciale, oltre 35 anni nell'industria farmaceutica."
+      },
+      {
+        "img": "/img/inno-talks-3/mirko-rocci-speaker.jpg",
+        "w": 900,
+        "h": 1125,
+        "pos": "top",
+        "alt": "Mirko Rocci, moderatore della serata",
+        "titolo": "Mirko Rocci",
+        "testo": "Ideatore e curatore di Inno99, modera la serata."
+      },
+      {
+        "img": "/img/roberto-romanelli.jpg",
+        "w": 300,
+        "h": 300,
+        "fit": "persona",
+        "alt": "Roberto Romanelli, direttore generale del Tecnopolo d'Abruzzo",
+        "titolo": "Roberto Romanelli",
+        "testo": "Direttore generale del Tecnopolo d'Abruzzo."
+      }
     ]
   }
 ]
