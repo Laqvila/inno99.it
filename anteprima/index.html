@@ -9,7 +9,7 @@
 <meta name="description" content="Inno99 porta la cultura dell&#x27;innovazione nei locali del centro storico dell&#x27;Aquila con gli Inno Talks, gli Aperitivi dell&#x27;Innovazione, e con Inno Podcast. Un programma Innovalley nell&#x27;anno di L&#x27;Aquila Capitale Italiana della Cultura 2026." />
 <meta name="robots" content="noindex, nofollow" />
 <link rel="canonical" href="https://inno99.it/" />
-<meta name="theme-color" content="#121418" />
+<meta name="theme-color" content="#0A0D13" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Inno99" />
 <meta property="og:locale" content="it_IT" />
@@ -25,8 +25,10 @@
 <meta name="twitter:description" content="Gli Aperitivi dell&#x27;Innovazione nei locali del centro storico dell&#x27;Aquila. Il 19 novembre 2026 oltre cinquanta persone a Palazzo Fibbioni per il terzo Inno Talks. L&#x27;ultima serata dell&#x27;anno è venerdì 18 dicembre al Public Enemy, «Nessuno innova da solo» con Marco Maria Gentile." />
 <meta name="twitter:image" content="https://inno99.it/img/inno-talks-2/sala.jpg" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%2322252C'/%3E%3Ccircle cx='50' cy='44' r='14' fill='%23E97B26'/%3E%3C/svg%3E" />
-<link rel="preload" href="/anteprima/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="stylesheet" href="/anteprima/styles.css?v=7d36bc80cb" />
+<link rel="preload" href="/anteprima/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/anteprima/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/anteprima/styles.css?v=0cc24d5402" />
+<link rel="stylesheet" href="/anteprima/video/player.css?v=ee40ddb974" />
 <noscript><link rel="stylesheet" href="/noscript.css" /></noscript>
 <script type="application/ld+json">
 {
@@ -62,12 +64,15 @@
 <g id="rayS"><rect x="-2" y="-42" width="4" height="24" rx="2"/><circle cx="0" cy="-49" r="6"/><circle cx="-6.4" cy="-43" r="4.6"/><circle cx="6.4" cy="-43" r="4.6"/></g>
 <symbol id="burst" viewBox="-84 -84 168 168"><use href="#rayL" fill="#F08020" transform="rotate(0)"/><use href="#rayS" fill="#D42A70" transform="rotate(22.5)"/><use href="#rayL" fill="#F0B400" transform="rotate(45)"/><use href="#rayS" fill="#F08020" transform="rotate(67.5)"/><use href="#rayL" fill="#D42A70" transform="rotate(90)"/><use href="#rayS" fill="#F0B400" transform="rotate(112.5)"/><use href="#rayL" fill="#F08020" transform="rotate(135)"/><use href="#rayS" fill="#D42A70" transform="rotate(157.5)"/><use href="#rayL" fill="#F0B400" transform="rotate(180)"/><use href="#rayS" fill="#F08020" transform="rotate(202.5)"/><use href="#rayL" fill="#D42A70" transform="rotate(225)"/><use href="#rayS" fill="#F0B400" transform="rotate(247.5)"/><use href="#rayL" fill="#F08020" transform="rotate(270)"/><use href="#rayS" fill="#D42A70" transform="rotate(292.5)"/><use href="#rayL" fill="#F0B400" transform="rotate(315)"/><use href="#rayS" fill="#F08020" transform="rotate(337.5)"/><circle cx="0" cy="0" r="12.5" fill="#F08020"/></symbol>
 </defs></svg>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-glow glow-a" aria-hidden="true"></div>
+<div class="bg-glow glow-b" aria-hidden="true"></div>
 <a class="skip" href="#main">Vai al contenuto</a>
 <header class="site-head" id="site-head">
   <div class="head-in">
     <a class="brand" href="/anteprima/" aria-label="Inno99, vai alla home">
       <span class="brand-mark"><svg class="brand-burst" viewBox="0 0 168 168" aria-hidden="true" focusable="false"><use href="#burst" width="168" height="168"/></svg></span>
-      <span class="brand-word">Inno99</span>
+      <span class="brand-word">Inn<span class="o">o</span>99</span>
     </a>
     <nav class="menu" aria-label="Menu principale">
       <ul class="menu-list">
@@ -78,6 +83,7 @@
           <div class="mega" id="mega-talks">
             <div class="mega-in">
               <div class="mega-intro">
+                <span class="mega-kicker">Gli appuntamenti</span>
                 <b class="mega-title">Gli Aperitivi dell'Innovazione</b>
                 <p>Serate a formula aperitivo nei locali del centro storico dell'Aquila, con ospiti d'eccellenza e dialogo con il pubblico.</p>
                 <a class="link-arrow" href="/anteprima/inno-talks/">Scopri il format <span>→</span></a>
@@ -94,9 +100,10 @@
     <a class="iv-chip" href="https://www.inno-valley.it" target="_blank" rel="noopener" aria-label="Innovalley Open Innovation Hub, sito ufficiale">
       <img src="/img/logo-innovalley.png" width="2048" height="1067" alt="Innovalley" />
     </a>
-    <a class="btn btn-sm btn-ghost head-cta" href="/anteprima/contatti/">Contatti</a>
+    <a class="btn btn-sm btn-glow head-cta" href="/anteprima/contatti/">Contatti</a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Apri il menu"><span></span><span></span><span></span></button>
   </div>
+  <div class="progress" aria-hidden="true"><span></span></div>
 </header>
 <div class="drawer" id="drawer">
   <nav class="drawer-nav" aria-label="Menu">
@@ -119,18 +126,26 @@
 </div>
 <main id="main">
 <section class="hero" id="top">
-  <div class="container">
-    <h1 class="hero-title">L'ecosistema dell'innovazione all'Aquila</h1>
-    <p class="hero-sub">Inno99 è il programma di Innovalley che porta ricerca e impresa nei locali del centro storico dell'Aquila. Un ospite d'eccellenza, una conversazione aperta con il pubblico e un aperitivo.</p>
-    <ul class="hero-meta">
-      <li>3 serate dal luglio 2026</li>
-      <li>22 uscite su 9 testate</li>
-      <li>Ingresso gratuito</li>
-    </ul>
+  <canvas id="constellation" aria-hidden="true"></canvas>
+  <div class="hero-burst" aria-hidden="true"><svg class="burst-svg" viewBox="0 0 168 168" aria-hidden="true" focusable="false"><use href="#burst" width="168" height="168"/></svg></div>
+  <div class="hero-inner">
+    <a class="hero-next" href="/anteprima/inno-talks/4/"><span class="pulse-dot"></span><span><b>Inno Talks #4</b> · «Nessuno innova da solo» con Marco Maria Gentile, venerdì 18 dicembre al Public Enemy</span><span class="arr" aria-hidden="true">→</span></a>
+    <h1 class="hero-title"><span class="w">L'ecosistema</span> <span class="w">dell'<span class="grad">innovazione</span></span><br /><span class="w">arriva</span> <span class="w">all'<span class="outline">Aquila</span></span></h1>
+    <p class="hero-sub"><strong>Inno99</strong> è il programma di <strong>Innovalley</strong> che porta la cultura dell'innovazione nei locali del centro storico dell'Aquila, con ospiti d'eccellenza, conversazioni aperte e una città che ha voglia di futuro.</p>
+    <p class="hero-tag">«Le idee migliori nascono davanti a un aperitivo»</p>
+    <div class="hero-cta">
+      <a class="btn btn-lg btn-glow" href="/anteprima/inno-talks/">Scopri gli appuntamenti <span class="btn-arrow">→</span></a>
+      <a class="btn btn-lg btn-ghost" href="#esito"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.5v7l6-3.5-6-3.5Z"/></svg> Rivedi l'ultima serata</a>
+    </div>
+    <div class="hero-meta">
+      <span class="chip-info"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V9l6-4 6 4v12"/><path d="M15 21V11l6 3v7M7 12h4M7 16h4"/></svg> Nell'anno di L'Aquila Capitale Italiana della Cultura 2026</span>
+      <span class="chip-info"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg> Sponsor unico Synergie Italia</span>
+    </div>
   </div>
+  <a href="#esito" class="scroll-hint" aria-label="Vai all'ultima serata"><span></span>scorri</a>
 </section>
 
-<section class="section flush-top" id="prossima-serata">
+<section class="section" id="prossima-serata">
   <div class="container">
     <div class="next-ev reveal">
   <div class="ne-media has-car">
@@ -138,9 +153,9 @@
     <span class="ne-date"><b>18</b><small>dic</small></span>
   </div>
   <div class="ne-body">
+    <span class="kicker"><span class="pulse-dot"></span> Prossima serata · Inno Talks #4</span>
     <h2><a href="/anteprima/inno-talks/4/">Nessuno innova da solo</a></h2>
     <p class="ne-sub">L'idea nasce da uno, si realizza insieme</p>
-    <p class="ne-tag">Inno Talks #4 · la prossima serata</p>
     <ul class="ne-facts">
       <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Venerdì 18 dicembre 2026 · ore 18:30</li>
       <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.7 7-11a7 7 0 1 0-14 0c0 5.3 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>Public Enemy, via Garibaldi 27, L'Aquila</li>
@@ -148,80 +163,268 @@
     </ul>
     <p class="ne-text">Marco Maria Gentile, con oltre 35 anni nell'industria farmaceutica, è l'ospite della serata di chiusura del 2026. Con lui un'impresa del Tecnopolo d'Abruzzo e l'intermezzo poetico-letterario di Marco Pace. L'aperitivo è offerto.</p>
     <div class="countdown" data-countdown="2026-12-18T18:30:00+01:00" role="timer" aria-label="Tempo che manca a Inno Talks #4" hidden><div><b data-u="g">0</b><small>giorni</small></div><div><b data-u="h">00</b><small>ore</small></div><div><b data-u="m">00</b><small>minuti</small></div><div><b data-u="s">00</b><small>secondi</small></div></div><p class="cd-live" hidden><span class="pulse-dot"></span> La serata è iniziata, ti aspettiamo</p>
-    <p class="ne-book">Ingresso gratuito fino a esaurimento posti. Per prenotare chiama o scrivi.</p>
     <div class="ph-cta">
-      <a class="btn btn-glow" href="tel:+393288295361"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg> 328 82 95 361</a>
-      <a class="btn btn-ghost" href="mailto:eventi@inno-valley.it?subject=Inno%20Talks%20%234%20%C2%B7%20prenotazione"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> eventi@inno-valley.it</a>
+      <a class="btn btn-glow" href="mailto:eventi@inno-valley.it?subject=Inno%20Talks%20%234%20%C2%B7%20prenotazione"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Prenota il posto</a>
+      <a class="btn btn-ghost" href="/anteprima/inno-talks/4/">Scopri la serata <span class="btn-arrow">→</span></a>
     </div>
-    <a class="link-arrow ne-more" href="/anteprima/inno-talks/4/">Il programma della serata <span aria-hidden="true">→</span></a>
+  </div>
+</div>
+    <div class="talk-video is-reel reveal" id="esito">
+      <div class="tv-player">
+        <video class="tv-reel" src="/video/inno-talks-3/reel.mp4?v=3" poster="/video/inno-talks-3/reel.jpg" controls playsinline preload="none" title="Inno Talks #3 · Le imprese del Tecnopolo · Il reel" width="720" height="1280"></video>
+      </div>
+      <div class="tv-text">
+        <span class="kicker">Com'è andata · Inno Talks #3</span>
+        <h2>Palazzo Fibbioni pieno per <span class="grad">Le imprese del Tecnopolo</span></h2>
+        <p>Oltre cinquanta tra studenti, ricercatori, imprenditori e giovani del servizio civile hanno riempito la Sala Rivera il 19 novembre. L'assessore regionale alla Cultura Roberto Santangelo ha portato il saluto della Regione Abruzzo, Roberto Romanelli ha introdotto R13 Technology e Mirko Rocci ha presentato L'AquiLive e Clair Clinique.</p>
+        <p>Per la prima volta la serata ha avuto anche un intermezzo poetico-letterario, affidato a Marco Pace, e si è chiusa con l'aperitivo al Ristorante Connubio.</p>
+        <ul class="tv-facts">
+          <li><b>19 novembre</b><span>Sala Rivera, Palazzo Fibbioni</span></li>
+          <li><b>Oltre 50</b><span>persone in sala</span></li>
+        </ul>
+        <div class="tv-actions">
+          <a class="btn btn-glow" href="/anteprima/inno-talks/3/">La pagina della serata <span class="btn-arrow">→</span></a>
+          <a class="btn btn-ghost" href="/anteprima/inno-talks/3/#foto">Le foto</a>
+        </div>
+      </div>
+    </div>
+    <div class="press-grid press-spot">
+<article class="press-card featured reveal" data-evento="3" data-tipo="cartaceo">
+  <span class="press-media paper"><img src="/img/stampa/il-centro-21-novembre.jpg" alt="" width="1368" height="752" loading="lazy" /></span>
+  <div class="press-body">
+    <div class="press-head"><span class="press-src">Il Centro</span><span class="press-badge cartaceo">Cartaceo</span></div>
+    <h3 class="press-title"><a href="/img/stampa/il-centro-21-novembre-pagina.jpg" target="_blank">Il Tecnopolo punta su Mirko Rocci. Per lui un ruolo di guida scientifica</a></h3>
+    <p>Il racconto della serata a Palazzo Fibbioni, con oltre cinquanta persone in sala, gli interventi di R13 Technology, Clair Clinique e Marco Pace e l'annuncio del direttore generale del Tecnopolo d'Abruzzo Roberto Romanelli, che pensa per Mirko Rocci a un ruolo di guida scientifica.</p>
+    <div class="press-foot"><span class="press-date">21 novembre 2026 · pagina 28, edizione dell'Aquila · Inno Talks #3</span><span class="press-go">Vedi l'articolo <span aria-hidden="true">→</span></span></div>
+  </div>
+</article>
+</div>
+  </div>
+</section>
+
+<section class="section flush-top" id="appuntamenti">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker">Gli appuntamenti</span>
+      <h2>Il calendario degli <span class="grad">Inno Talks</span></h2>
+      <p class="lead">Una serata alla volta, nei locali del centro storico. Da luglio a dicembre 2026 gli Aperitivi dell'Innovazione mettono nella stessa sala ricerca, impresa e città.</p>
+    </div>
+    <div class="talks reveal-line">
+  <div class="talks-line" aria-hidden="true"><span></span></div>
+  <div class="talks-grid" data-stagger>
+<div class="reveal"><a class="talk-card tilt" href="/anteprima/inno-talks/1/">
+  <span class="tc-media"><img src="/img/inno99-debutto-laquilablog.jpg" alt="Il pubblico in sala da Ju Boss durante il primo Inno Talks" width="2048" height="1128" loading="lazy" /><span class="tc-num">#1</span><span class="tc-state">Tutto esaurito</span></span>
+  <span class="tc-body">
+    <span class="tc-date">2 luglio 2026 · Ju Boss</span>
+    <span class="tc-title">Spazio e innovazione</span>
+    <span class="tc-text">Il debutto, con l'ing. Marziale Feudale sulla sostenibilità della nuova corsa allo spazio. Tutto esaurito.</span>
+    <span class="tc-go">Com'è andata <span aria-hidden="true">→</span></span>
+  </span>
+</a></div>
+<div class="reveal"><a class="talk-card tilt" href="/anteprima/inno-talks/2/">
+  <span class="tc-media"><img src="/img/inno-talks-2/sala.jpg" alt="La sala dell&#x27;Irish Pub Via Verdi piena di pubblico durante Inno Talks #2" width="1600" height="900" loading="lazy" /><span class="tc-num">#2</span><span class="tc-state">Diretta disponibile</span></span>
+  <span class="tc-body">
+    <span class="tc-date">24 settembre 2026 · Irish Pub Via Verdi</span>
+    <span class="tc-title">Dalla ricerca al prodotto</span>
+    <span class="tc-text">Il keynote del prof. Michele Flammini e le imprese del Tecnopolo d'Abruzzo. Oltre 40 persone e la diretta integrale da rivedere.</span>
+    <span class="tc-go">Com'è andata <span aria-hidden="true">→</span></span>
+  </span>
+</a></div>
+<div class="reveal"><a class="talk-card tilt" href="/anteprima/inno-talks/3/">
+  <span class="tc-media"><img src="/img/inno-talks-3/serata/sala.jpg" alt="La Sala Rivera di Palazzo Fibbioni piena di pubblico durante Inno Talks #3" width="1600" height="900" loading="lazy" /><span class="tc-num">#3</span><span class="tc-state">Sala piena</span></span>
+  <span class="tc-body">
+    <span class="tc-date">19 novembre 2026 · Palazzo Fibbioni</span>
+    <span class="tc-title">Le imprese del Tecnopolo</span>
+    <span class="tc-text">R13 Technology, Clair Clinique e, per la prima volta, un intermezzo poetico-letterario. Oltre 50 persone e il reel della serata.</span>
+    <span class="tc-go">Com'è andata <span aria-hidden="true">→</span></span>
+  </span>
+</a></div>
+<div class="reveal"><a class="talk-card tilt is-next" href="/anteprima/inno-talks/4/">
+  <span class="tc-media"><img src="/img/inno-talks-4/nessuno-innova-da-solo.jpg" alt="La locandina di Inno Talks #4, Nessuno innova da solo, venerdì 18 dicembre 2026 al Public Enemy" width="1600" height="900" loading="lazy" /><span class="tc-num">#4</span><span class="tc-state next"><span class="pulse-dot"></span> Prossima serata</span></span>
+  <span class="tc-body">
+    <span class="tc-date">18 dicembre 2026 · ore 18:30 · Public Enemy</span>
+    <span class="tc-title">Nessuno innova da solo</span>
+    <span class="tc-text">Marco Maria Gentile, con oltre 35 anni nell'industria farmaceutica, è l'ospite della serata di chiusura del 2026. Con lui un'impresa del Tecnopolo d'Abruzzo e l'intermezzo poetico-letterario di Marco Pace. L'aperitivo è offerto.</span>
+    <span class="tc-go">Scopri la serata <span aria-hidden="true">→</span></span>
+  </span>
+</a></div>
+  </div>
+</div>
+    <div class="sec-foot"><a class="link-arrow" href="/anteprima/inno-talks/">Com'è fatta una serata <span>→</span></a></div>
+  </div>
+</section>
+
+<section class="section flush-top" id="app">
+  <div class="container">
+    <div class="app-band reveal">
+  <div class="ab-text">
+    <span class="ab-kicker"><img src="/img/laquilive/icona.png" alt="" width="44" height="44" loading="lazy" /> Gli appuntamenti in tasca</span>
+    <h2>Tutti gli Inno Talks su <span class="aql">L'Aqui<i>Live</i></span></h2>
+    <p>L'app gratuita con tutti gli eventi dell'Aquila e provincia ha una sezione dedicata a Inno99. Salvi la serata, scegli quando ricevere il promemoria e il prossimo appuntamento non ti sfugge.</p>
+    <div class="stores"><a class="store-btn" href="https://apps.apple.com/it/app/laquilive/id6796280318" target="_blank" rel="noopener" aria-label="Scarica L&#39;AquiLive da App Store per iPhone"><svg class="store-mark" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12.15 6.9c-.95 0-2.42-1.08-3.96-1.04-2.04.03-3.91 1.18-4.96 3.01-2.12 3.68-.55 9.1 1.52 12.09 1.01 1.45 2.21 3.09 3.79 3.04 1.52-.07 2.09-.99 3.94-.99 1.83 0 2.35.99 3.96.95 1.64-.03 2.68-1.48 3.68-2.95 1.16-1.69 1.64-3.33 1.66-3.42-.04-.01-3.18-1.22-3.22-4.86-.03-3.04 2.48-4.49 2.6-4.56-1.43-2.09-3.62-2.32-4.39-2.38-2-.16-3.68 1.09-4.62 1.09zm3.38-3.07c.84-1.01 1.4-2.43 1.25-3.83-1.21.05-2.66.81-3.53 1.82-.78.9-1.45 2.34-1.27 3.71 1.34.1 2.71-.69 3.55-1.7z"/></svg><span><small>Scarica su</small><b>App Store</b></span></a><a class="store-btn" href="https://play.google.com/store/apps/details?id=it.aqlive99.app&amp;referrer=utm_source%3Dinno99%26utm_medium%3Dsito" target="_blank" rel="noopener" aria-label="Scarica L&#39;AquiLive da Google Play per Android"><svg class="store-mark" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8c-.3.3-.4.7-.4 1.3v17.8c0 .6.1 1 .4 1.3l10-10.2z"/><path fill="#FFCE00" d="m17 15.6-3.4-3.4L17 8.8l4 2.3c1.2.7 1.2 1.7 0 2.4z"/><path fill="#FF3A44" d="M17 15.6 13.6 12.2 3.6 22.2c.4.4 1 .4 1.7 0z"/><path fill="#00F076" d="M17 8.8 5.3 2.1c-.7-.4-1.3-.4-1.7 0l10 10.1z"/></svg><span><small>Disponibile su</small><b>Google Play</b></span></a></div>
+    <a class="link-arrow" href="/anteprima/laquilive/">Scopri L'AquiLive <span>→</span></a>
+  </div>
+  <div class="ab-phones">
+    <figure class="phone back"><img src="/img/laquilive/oggi-in-citta.jpg" alt="La schermata Oggi in città di L&#x27;AquiLive con gli eventi del giorno e i Servizi esclusivi" width="600" height="1298" loading="lazy" /></figure>
+    <figure class="phone front"><img src="/img/laquilive/servizi-inno99.jpg" alt="La sezione Servizi esclusivi di L&#x27;AquiLive con Inno99 in evidenza" width="600" height="1132" loading="lazy" /></figure>
+    <span class="ab-chip" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg> Inno99 in evidenza</span>
   </div>
 </div>
   </div>
 </section>
 
-<section class="section" id="serate">
+
+<section class="section section-alt" id="rivedi">
   <div class="container">
-    <div class="sec-head">
-      <h2>Le serate</h2>
-      <p class="lead">Ogni Inno Talks si tiene in un locale diverso del centro storico. Per ogni serata trovi il racconto, le foto, i video e la stampa.</p>
+    <div class="talk-video reveal">
+      <div class="tv-player">
+        <div class="hls-player" data-hls="/video/inno-talks-2/index.m3u8">
+          <video playsinline preload="none" poster="/video/inno-talks-2/poster.jpg" title="Inno Talks #2 · Dalla ricerca al prodotto · La diretta"></video>
+          <button type="button" class="hls-play" aria-label="Guarda la diretta di Inno Talks #2"><span class="hls-play-icon"></span><span class="hls-play-label">Guarda la diretta</span></button>
+          <p class="hls-err">Il video non si carica su questo browser. <a href="/video/inno-talks-2/" target="_blank" rel="noopener">Aprilo in una nuova scheda</a></p>
+        </div>
+      </div>
+      <div class="tv-text">
+        <span class="kicker">La diretta integrale</span>
+        <h2>Rivedi Inno Talks #2</h2>
+        <p>«Dalla ricerca al prodotto». Il keynote del prof. Michele Flammini, le storie di West Aquila e Accyourate Group e il dialogo con il pubblico, nella serata condotta da Mirko Rocci.</p>
+        <ul class="tv-facts">
+          <li><b>24 settembre</b><span>Irish Pub Via Verdi</span></li>
+          <li><b>85 minuti</b><span>di registrazione</span></li>
+        </ul>
+        <div class="tv-actions">
+          <a class="btn btn-glow" href="/anteprima/inno-talks/2/">La pagina della serata <span class="btn-arrow">→</span></a>
+          <a class="btn btn-ghost" href="/docs/Inno99_InnoTalks2_resoconto_24settembre2026.pdf" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h8"/></svg> Resoconto</a>
+        </div>
+      </div>
     </div>
-    <ol class="season" reversed>
-<li class="season-item is-next"><a href="/anteprima/inno-talks/4/">
-  <span class="si-media"><img src="/img/inno-talks-4/nessuno-innova-da-solo.jpg" alt="" width="1600" height="900" loading="lazy" /></span>
-  <span class="si-n">#4</span>
-  <span class="si-body"><span class="si-date">18 dicembre 2026 · Public Enemy</span><b class="si-title">Nessuno innova da solo</b><span class="si-text">Marco Maria Gentile, con oltre 35 anni nell'industria farmaceutica, è l'ospite della serata di chiusura del 2026. Con lui un'impresa del Tecnopolo d'Abruzzo e l'intermezzo poetico-letterario di Marco Pace. L'aperitivo è offerto.</span></span>
-  <span class="si-state">Prossima serata <span aria-hidden="true">→</span></span>
-</a></li>
-<li class="season-item"><a href="/anteprima/inno-talks/3/">
-  <span class="si-media"><img src="/img/inno-talks-3/serata/sala.jpg" alt="" width="1600" height="900" loading="lazy" /></span>
-  <span class="si-n">#3</span>
-  <span class="si-body"><span class="si-date">19 novembre 2026 · Palazzo Fibbioni</span><b class="si-title">Le imprese del Tecnopolo</b><span class="si-text">R13 Technology, Clair Clinique e, per la prima volta, un intermezzo poetico-letterario. Oltre 50 persone e il reel della serata.</span></span>
-  <span class="si-state">Racconto, foto e stampa <span aria-hidden="true">→</span></span>
-</a></li>
-<li class="season-item"><a href="/anteprima/inno-talks/2/">
-  <span class="si-media"><img src="/img/inno-talks-2/sala.jpg" alt="" width="1600" height="900" loading="lazy" /></span>
-  <span class="si-n">#2</span>
-  <span class="si-body"><span class="si-date">24 settembre 2026 · Irish Pub Via Verdi</span><b class="si-title">Dalla ricerca al prodotto</b><span class="si-text">Il keynote del prof. Michele Flammini e le imprese del Tecnopolo d'Abruzzo. Oltre 40 persone e la diretta integrale da rivedere.</span></span>
-  <span class="si-state">Racconto, foto e stampa <span aria-hidden="true">→</span></span>
-</a></li>
-<li class="season-item"><a href="/anteprima/inno-talks/1/">
-  <span class="si-media"><img src="/img/inno99-debutto-laquilablog.jpg" alt="" width="2048" height="1128" loading="lazy" /></span>
-  <span class="si-n">#1</span>
-  <span class="si-body"><span class="si-date">2 luglio 2026 · Ju Boss</span><b class="si-title">Spazio e innovazione</b><span class="si-text">Il debutto, con l'ing. Marziale Feudale sulla sostenibilità della nuova corsa allo spazio. Tutto esaurito.</span></span>
-  <span class="si-state">Racconto, foto e stampa <span aria-hidden="true">→</span></span>
-</a></li>
-</ol>
-    <div class="sec-foot"><a class="link-arrow" href="/anteprima/inno-talks/">Com'è fatta una serata <span aria-hidden="true">→</span></a></div>
   </div>
 </section>
 
-<section class="section section-alt" id="stampa">
+<section class="section tight">
   <div class="container">
-    <div class="sec-head">
-      <h2>Ne parla la stampa</h2>
-      <p class="lead">Quotidiani, giornali online e televisioni hanno seguito ogni serata.</p>
-    </div>
-    <ul class="outlets" aria-label="Le testate che hanno raccontato Inno99"><li>Il Centro</li><li>AbruzzoWeb</li><li>L'Aquila Blog</li><li>Espressione24</li><li>Rete8</li><li>Tecnopolo d'Abruzzo</li><li>StreamingWorld TV</li><li>Assergi Racconta</li><li>AbruzzoSera</li></ul>
-    <ul class="press-list">
-<li><a href="/img/stampa/il-centro-21-novembre-pagina.jpg" target="_blank"><span class="pl-src">Il Centro</span><span class="pl-title">Il Tecnopolo punta su Mirko Rocci. Per lui un ruolo di guida scientifica</span><span class="pl-meta">21 novembre 2026 · Cartaceo · Inno Talks #3</span></a></li>
-<li><a href="https://www.abruzzoweb.it/tecnopolo-romanelli-rocci-guida-scientifica-sala-piena-per-inno-talks/" target="_blank" rel="noopener"><span class="pl-src">AbruzzoWeb</span><span class="pl-title">Tecnopolo: Romanelli, «Rocci guida scientifica», sala piena per Inno Talks</span><span class="pl-meta">21 novembre 2026 · Online · Inno Talks #3</span></a></li>
-<li><a href="/img/stampa/il-centro-19-novembre-pagina.jpg" target="_blank"><span class="pl-src">Il Centro</span><span class="pl-title">Innovazione, oggi appuntamento con due eccellenze del Tecnopolo</span><span class="pl-meta">19 novembre 2026 · Cartaceo · Inno Talks #3</span></a></li>
-<li><a href="https://www.laquilablog.it/inno99-elettronica-e-poesia-si-incontrano-nel-nuovo-appuntamento-allaquila/" target="_blank" rel="noopener"><span class="pl-src">L'Aquila Blog</span><span class="pl-title">Inno99, elettronica e poesia si incontrano nel nuovo appuntamento all'Aquila</span><span class="pl-meta">18 novembre 2026 · Anteprima · Inno Talks #3</span></a></li>
-</ul>
-    <div class="sec-foot"><a class="btn btn-ghost" href="/anteprima/rassegna-stampa/">Tutta la rassegna stampa</a></div>
+    <div class="stats reveal">
+  <div class="stat"><span class="num" data-to="3">3</span><span class="lbl">serate realizzate</span></div>
+  <div class="stat"><span class="num" data-to="13">13</span><span class="lbl">ospiti intervenuti</span></div>
+  <div class="stat"><span class="num" data-to="22">22</span><span class="lbl">uscite sulla stampa</span></div>
+  <div class="stat"><span class="num" data-to="50" data-suffix="+">50+</span><span class="lbl">persone all'ultima serata</span></div>
+</div>
   </div>
 </section>
 
-<section class="section" id="chi">
-  <div class="container about">
-    <div class="about-text">
-      <h2>Chi c'è dietro</h2>
-      <p>Inno99 è nato da un'idea di Mirko Rocci e Federico Fioriti per Innovalley Open Innovation Hub. Mirko Rocci, fisico, cura il programma e conduce ogni serata. Il ciclo 2026 ha come sponsor unico Synergie Italia.</p>
-      <a class="link-arrow" href="/anteprima/chi-siamo/">Chi siamo <span aria-hidden="true">→</span></a>
+<section class="section" id="verticali">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker">Le due verticali</span>
+      <h2>Un format <span class="grad">dal vivo</span>, una voce <span class="grad">da ascoltare</span></h2>
     </div>
-    <div class="about-logos">
-      <a class="p-logo-iv" href="https://www.inno-valley.it" target="_blank" rel="noopener" aria-label="Innovalley Open Innovation Hub"><img src="/img/logo-innovalley.png" width="2048" height="1067" alt="Innovalley" loading="lazy" /></a>
-      <a class="p-logo" href="/anteprima/chi-siamo/#sponsor"><small>Sponsor unico</small>Synergie Italia</a>
+    <div class="vert-grid" data-stagger>
+      <article class="vert-card reveal">
+        <span class="vert-badge live"><span class="pulse-dot"></span> Attivo</span>
+        <div class="vert-emblem">
+          <svg viewBox="0 0 560 560" class="emblem-glass" aria-hidden="true">
+            <g class="glass-strokes" fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="150" y1="170" x2="410" y2="170"/><line x1="150" y1="170" x2="280" y2="320"/><line x1="410" y1="170" x2="280" y2="320"/><line x1="280" y1="320" x2="280" y2="430"/><line x1="210" y1="430" x2="350" y2="430"/><line x1="150" y1="170" x2="92" y2="120"/><line x1="410" y1="170" x2="468" y2="120"/><line x1="150" y1="170" x2="110" y2="232"/>
+            </g>
+            <g class="glass-nodes"><circle cx="150" cy="170" r="30"/><circle cx="410" cy="170" r="30"/><circle cx="280" cy="430" r="20"/><circle cx="92" cy="120" r="20"/><circle cx="468" cy="120" r="20"/><circle cx="110" cy="232" r="17"/><circle cx="210" cy="430" r="15"/><circle cx="350" cy="430" r="15"/></g>
+            <circle cx="280" cy="232" r="40" class="olive"/><circle cx="318" cy="150" r="11" class="bubble"/><circle cx="300" cy="100" r="7" class="bubble"/>
+          </svg>
+        </div>
+        <h3>Inno Talks</h3>
+        <p class="vert-kick">Gli Aperitivi dell'Innovazione</p>
+        <p>Serate a formula aperitivo in locali selezionati del centro storico. Un ospite d'eccellenza racconta il suo percorso, poi la parola passa al pubblico.</p>
+        <ul class="vert-list">
+          <li>Relatori d'eccellenza, nazionali e del territorio</li>
+          <li>Conduzione curatoriale di Mirko Rocci</li>
+          <li>Ingresso gratuito, posti limitati</li>
+        </ul>
+        <a href="/anteprima/inno-talks/" class="link-arrow">Scopri gli Inno Talks <span>→</span></a>
+      </article>
+      <article class="vert-card soon reveal">
+        <span class="vert-badge soon-badge">In arrivo · ottobre 2026</span>
+        <div class="vert-emblem">
+          <svg viewBox="0 0 560 560" class="emblem-mic" aria-hidden="true">
+            <rect x="205" y="120" width="150" height="220" rx="75" class="mic-body"/>
+            <g class="mic-lines" stroke-width="9" stroke-linecap="round"><line x1="232" y1="190" x2="328" y2="190"/><line x1="232" y1="225" x2="328" y2="225"/><line x1="232" y1="260" x2="328" y2="260"/></g>
+            <path class="mic-arc" d="M170 250 a110 110 0 0 0 220 0" fill="none" stroke-width="13" stroke-linecap="round"/>
+            <line x1="280" y1="360" x2="280" y2="430" class="mic-stem" stroke-width="13" stroke-linecap="round"/>
+            <line x1="210" y1="430" x2="350" y2="430" class="mic-base" stroke-width="13" stroke-linecap="round"/>
+            <circle cx="262" cy="158" r="22" class="mic-orange"/><circle cx="372" cy="150" r="13" class="mic-orange"/><circle cx="408" cy="115" r="8" class="mic-orange"/>
+          </svg>
+        </div>
+        <h3>Inno Podcast</h3>
+        <p class="vert-kick">Le voci dell'innovazione</p>
+        <p>Gli ospiti degli Inno Talks intervistati da Mirko Rocci in formato podcast professionale. Un dialogo tra pari su scelte coraggiose, fallimenti formativi e intuizioni che cambiano le traiettorie.</p>
+        <a href="/anteprima/inno-podcast/" class="link-arrow">Scopri Inno Podcast <span>→</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker">Rassegna stampa</span>
+      <h2>La stampa racconta <span class="grad">Inno99</span></h2>
+      <p class="lead">22 uscite su 9 testate tra quotidiani, giornali online e interviste.</p>
+    </div>
+    <div class="outlets" aria-label="Le testate che hanno raccontato Inno99"><div class="outlets-track"><span>Il Centro</span><span>AbruzzoWeb</span><span>L'Aquila Blog</span><span>Espressione24</span><span>Rete8</span><span>Tecnopolo d'Abruzzo</span><span>StreamingWorld TV</span><span>Assergi Racconta</span><span>AbruzzoSera</span><span aria-hidden="true">Il Centro</span><span aria-hidden="true">AbruzzoWeb</span><span aria-hidden="true">L'Aquila Blog</span><span aria-hidden="true">Espressione24</span><span aria-hidden="true">Rete8</span><span aria-hidden="true">Tecnopolo d'Abruzzo</span><span aria-hidden="true">StreamingWorld TV</span><span aria-hidden="true">Assergi Racconta</span><span aria-hidden="true">AbruzzoSera</span></div></div>
+    <div class="press-grid" data-stagger>
+<article class="press-card reveal" data-evento="3" data-tipo="cartaceo">
+  <span class="press-media paper"><img src="/img/stampa/il-centro-21-novembre.jpg" alt="" width="1368" height="752" loading="lazy" /></span>
+  <div class="press-body">
+    <div class="press-head"><span class="press-src">Il Centro</span><span class="press-badge cartaceo">Cartaceo</span></div>
+    <h3 class="press-title"><a href="/img/stampa/il-centro-21-novembre-pagina.jpg" target="_blank">Il Tecnopolo punta su Mirko Rocci. Per lui un ruolo di guida scientifica</a></h3>
+    <p>Il racconto della serata a Palazzo Fibbioni, con oltre cinquanta persone in sala, gli interventi di R13 Technology, Clair Clinique e Marco Pace e l'annuncio del direttore generale del Tecnopolo d'Abruzzo Roberto Romanelli, che pensa per Mirko Rocci a un ruolo di guida scientifica.</p>
+    <div class="press-foot"><span class="press-date">21 novembre 2026 · pagina 28, edizione dell'Aquila · Inno Talks #3</span><span class="press-go">Vedi l'articolo <span aria-hidden="true">→</span></span></div>
+  </div>
+</article>
+<article class="press-card reveal" data-evento="3" data-tipo="online">
+  <span class="press-media"><img src="/img/stampa/abruzzoweb-21-novembre.jpg" alt="" width="640" height="420" loading="lazy" /></span>
+  <div class="press-body">
+    <div class="press-head"><span class="press-src">AbruzzoWeb</span><span class="press-badge online">Online</span></div>
+    <h3 class="press-title"><a href="https://www.abruzzoweb.it/tecnopolo-romanelli-rocci-guida-scientifica-sala-piena-per-inno-talks/" target="_blank" rel="noopener">Tecnopolo: Romanelli, «Rocci guida scientifica», sala piena per Inno Talks</a></h3>
+    <p>Il resoconto della serata a Palazzo Fibbioni, con oltre cinquanta persone in sala, e l'annuncio del direttore generale del Tecnopolo d'Abruzzo Roberto Romanelli, che per Mirko Rocci pensa al ruolo di guida scientifica del polo.</p>
+    <div class="press-foot"><span class="press-date">21 novembre 2026 · Inno Talks #3</span><span class="press-go">Leggi l'articolo <span aria-hidden="true">→</span></span></div>
+  </div>
+</article>
+<article class="press-card reveal" data-evento="3" data-tipo="cartaceo">
+  <span class="press-media paper"><img src="/img/stampa/il-centro-19-novembre.jpg" alt="" width="1368" height="404" loading="lazy" /></span>
+  <div class="press-body">
+    <div class="press-head"><span class="press-src">Il Centro</span><span class="press-badge cartaceo">Cartaceo</span></div>
+    <h3 class="press-title"><a href="/img/stampa/il-centro-19-novembre-pagina.jpg" target="_blank">Innovazione, oggi appuntamento con due eccellenze del Tecnopolo</a></h3>
+    <p>Il giorno della serata, le due imprese del Tecnopolo d'Abruzzo attese a Palazzo Fibbioni, Clair Clinique e R13 Technology, con Mirko Rocci a presentare e moderare l'incontro.</p>
+    <div class="press-foot"><span class="press-date">19 novembre 2026 · pagina 28, edizione dell'Aquila · Inno Talks #3</span><span class="press-go">Vedi l'articolo <span aria-hidden="true">→</span></span></div>
+  </div>
+</article>
+</div>
+    <div class="sec-foot"><a class="btn btn-ghost" href="/anteprima/rassegna-stampa/">Tutta la rassegna stampa <span class="btn-arrow">→</span></a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="partners reveal">
+      <span class="partners-lbl">Chi rende possibile Inno99</span>
+      <div class="partners-row">
+        <a class="p-logo-iv" href="https://www.inno-valley.it" target="_blank" rel="noopener" aria-label="Innovalley Open Innovation Hub"><img src="/img/logo-innovalley.png" width="2048" height="1067" alt="Innovalley" loading="lazy" /></a>
+        <a class="p-logo" href="/anteprima/chi-siamo/#sponsor"><small>Sponsor unico</small>Synergie Italia</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="container">
+    <div class="cta-box reveal">
+      <span class="kicker">Il prossimo appuntamento</span>
+      <h2>Ci vediamo il <span class="grad">18 dicembre</span></h2>
+      <p>L'ultimo Inno Talks dell'anno è venerdì 18 dicembre alle 18:30 al Public Enemy, in via Garibaldi 27. Marco Maria Gentile presenta «Nessuno innova da solo. L'idea nasce da uno, si realizza insieme», con un'impresa del Tecnopolo d'Abruzzo e l'intermezzo poetico-letterario di Marco Pace. L'ingresso è gratuito fino a esaurimento posti, l'aperitivo è offerto e la prenotazione è gradita.</p>
+      <div class="ph-cta">
+        <a class="btn btn-lg btn-glow" href="mailto:eventi@inno-valley.it?subject=Inno%20Talks%20%234%20%C2%B7%20prenotazione">Prenota il posto <span class="btn-arrow">→</span></a>
+        <a class="btn btn-lg btn-ghost" href="/anteprima/inno-talks/4/">La prossima serata</a>
+      </div>
+      <div class="cta-contacts"><a href="tel:+393288295361">328 82 95 361</a><span class="sep"></span><a href="mailto:eventi@inno-valley.it">eventi@inno-valley.it</a></div>
     </div>
   </div>
 </section>
@@ -229,7 +432,7 @@
 <footer class="footer">
   <div class="container footer-grid">
     <div class="footer-brand">
-      <a class="brand" href="/anteprima/" aria-label="Inno99, vai alla home"><span class="brand-mark"><svg class="brand-burst" viewBox="0 0 168 168" aria-hidden="true" focusable="false"><use href="#burst" width="168" height="168"/></svg></span><span class="brand-word">Inno99</span></a>
+      <a class="brand" href="/anteprima/" aria-label="Inno99, vai alla home"><span class="brand-mark"><svg class="brand-burst" viewBox="0 0 168 168" aria-hidden="true" focusable="false"><use href="#burst" width="168" height="168"/></svg></span><span class="brand-word">Inn<span class="o">o</span>99</span></a>
       <p>L'ecosistema dell'innovazione all'Aquila. Un programma di Innovalley nell'anno di L'Aquila Capitale Italiana della Cultura 2026.</p>
       <a class="p-logo-iv" href="https://www.inno-valley.it" target="_blank" rel="noopener" aria-label="Innovalley Open Innovation Hub"><img src="/img/logo-innovalley.png" width="2048" height="1067" alt="Innovalley" loading="lazy" /></a>
     </div>
@@ -259,6 +462,7 @@
   </div>
 </footer>
 <button class="to-top" type="button" aria-label="Torna all'inizio della pagina"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>
-<script src="/anteprima/main.js?v=dd7a9c9a76"></script>
+<script src="/anteprima/main.js?v=91917c3840"></script>
+<script src="/video/player.js?v=77e8ca23e3"></script>
 </body>
 </html>

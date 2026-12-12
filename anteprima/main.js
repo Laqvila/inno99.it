@@ -126,6 +126,83 @@
     nums.forEach((n) => { n.textContent = "0"; io2.observe(n); });
   }
 
+  /* ---------- luce che segue il puntatore e inclinazione 3D ---------- */
+  if (fine && !reduce) {
+    document.querySelectorAll(".card").forEach((card) => {
+      card.addEventListener("pointermove", (e) => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", e.clientX - r.left + "px");
+        card.style.setProperty("--my", e.clientY - r.top + "px");
+      });
+    });
+    document.querySelectorAll(".tilt").forEach((el) => {
+      el.addEventListener("pointermove", (e) => {
+        const r = el.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5;
+        const y = (e.clientY - r.top) / r.height - 0.5;
+        el.style.setProperty("--ry", (x * 3).toFixed(2) + "deg");
+        el.style.setProperty("--rx", (-y * 3).toFixed(2) + "deg");
+      });
+      el.addEventListener("pointerleave", () => {
+        el.style.setProperty("--ry", "0deg");
+        el.style.setProperty("--rx", "0deg");
+      });
+    });
+  }
+
+  /* ---------- costellazione della home ---------- */
+  const canvas = document.getElementById("constellation");
+  if (canvas && !reduce) {
+    const ctx = canvas.getContext("2d");
+    let w, h, dpr, pts, raf = null;
+    const mouse = { x: -999, y: -999 };
+    const conf = () => {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = canvas.clientWidth; h = canvas.clientHeight;
+      canvas.width = w * dpr; canvas.height = h * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const n = Math.min(Math.floor((w * h) / 17000), 80);
+      pts = Array.from({ length: n }, () => ({
+        x: Math.random() * w, y: Math.random() * h,
+        vx: (Math.random() - 0.5) * 0.35, vy: (Math.random() - 0.5) * 0.35,
+        r: Math.random() * 1.6 + 0.6,
+      }));
+    };
+    const draw = () => {
+      ctx.clearRect(0, 0, w, h);
+      const maxD = 130;
+      for (let i = 0; i < pts.length; i++) {
+        const p = pts[i];
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < 0 || p.x > w) p.vx *= -1;
+        if (p.y < 0 || p.y > h) p.vy *= -1;
+        const mdx = p.x - mouse.x, mdy = p.y - mouse.y, md = Math.hypot(mdx, mdy);
+        if (md < 150 && md > 0) { p.x += (mdx / md) * 0.6; p.y += (mdy / md) * 0.6; }
+        for (let j = i + 1; j < pts.length; j++) {
+          const q = pts[j], d = Math.hypot(p.x - q.x, p.y - q.y);
+          if (d < maxD) {
+            ctx.strokeStyle = "rgba(237,125,43," + (1 - d / maxD) * 0.3 + ")";
+            ctx.lineWidth = 1;
+            ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke();
+          }
+        }
+        ctx.fillStyle = "rgba(242,147,63,.7)";
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+      }
+      raf = requestAnimationFrame(draw);
+    };
+    const start = () => { conf(); cancelAnimationFrame(raf); draw(); };
+    window.addEventListener("resize", start);
+    window.addEventListener("pointermove", (e) => {
+      const r = canvas.getBoundingClientRect();
+      mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top;
+    });
+    new IntersectionObserver((es) => es.forEach((e) => {
+      if (e.isIntersecting) { if (!raf) draw(); } else { cancelAnimationFrame(raf); raf = null; }
+    })).observe(canvas);
+    start();
+  }
+
   /* ---------- caroselli fotografici ---------- */
   document.querySelectorAll("[data-carousel]").forEach((car) => {
     const track = car.querySelector(".car-track");
