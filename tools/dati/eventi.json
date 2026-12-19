@@ -99,7 +99,7 @@
   },
   {
     "n": 4,
-    "stato": "prossimo",
+    "stato": "svolto",
     "data": "2026-12-18",
     "ora": "18:30",
     "inizio": "2026-12-18T18:30:00+01:00",
@@ -109,76 +109,27 @@
     "sottotitolo": "L'idea nasce da uno, si realizza insieme",
     "luogo": "Public Enemy",
     "luogo_esteso": "Public Enemy, via Garibaldi 27",
-    "sintesi": "La serata di chiusura del 2026 con due ospiti speciali. Marco Maria Gentile, oltre 35 anni nell'industria farmaceutica, presenta «Nessuno innova da solo». Ylenia Della Rocca, la professoressa universitaria più giovane d'Italia nel suo ambito, presenta «Fare ricerca in Abruzzo». Con loro l'intermezzo poetico-letterario di Marco Pace. L'aperitivo è offerto.",
-    "badge": "Prossima serata",
+    "sintesi": "La serata di chiusura con Marco Maria Gentile, Ylenia Della Rocca e l'intermezzo musicale di Marco Pace. Federico Fioriti ha annunciato Inno99 su scala regionale nel 2027. Il reel e le foto.",
+    "badge": "Sala piena",
     "ospiti": [
       "Marco Maria Gentile",
       "Ylenia Della Rocca",
       "Loreto Lombardi",
       "Claudia Pagliariccio",
-      "Roberto Romanelli",
-      "Marco Pace",
-      "Federico Fioriti"
+      "Marco Pace"
     ],
-    "extra": "Al termine l'aperitivo offerto al Public Enemy",
     "llms": [
-      "Venerdì 18 dicembre 2026 alle 18:30 al Public Enemy, via Garibaldi 27, nel centro storico dell'Aquila. È la serata di chiusura del 2026, dal titolo «Nessuno innova da solo. L'idea nasce da uno, si realizza insieme».",
-      "Ospite speciale Marco Maria Gentile, con oltre 35 anni di esperienza nell'industria farmaceutica e consulente senior in ricerca e sviluppo, che presenta l'intervento «Nessuno innova da solo. L'idea nasce da uno, si realizza insieme».",
-      "Ospite speciale anche Ylenia Della Rocca, laureata all'Università dell'Aquila, la professoressa universitaria più giovane in Italia a conseguire il ruolo nel suo ambito, pioniera nell'applicazione in Italia di un nuovo metodo di riprogrammazione cellulare, ideatrice e responsabile scientifica di LEVsSLA, curatrice e conduttrice di «Medicina Facile» su Rete8. Presenta l'intervento «Fare ricerca in Abruzzo».",
-      "Saluti istituzionali di Loreto Lombardi, sindaco di Scoppito, di Claudia Pagliariccio, consigliera comunale dell'Aquila, e di Roberto Romanelli, direttore generale del Tecnopolo d'Abruzzo. Invitato l'assessore regionale alla Cultura Roberto Santangelo.",
-      "Dialogo con il pubblico moderato da Mirko Rocci, fisico della materia condensata, ideatore e curatore di Inno99. Torna l'intermezzo poetico-letterario di Marco Pace. Conclusioni di Federico Fioriti, co-ideatore di Inno99.",
-      "Al termine l'Aperitivo dell'Innovazione, offerto, al Public Enemy. Ingresso gratuito fino a esaurimento posti, prenotazione gradita a eventi@inno-valley.it o al 328 82 95 361. Locandina su https://inno99.it/inno-talks/4/#locandina"
+      "Venerdì 18 dicembre 2026 al Public Enemy, via Garibaldi 27, nel centro storico dell'Aquila. È stata la serata di chiusura del primo anno di Inno99, dal titolo «Nessuno innova da solo. L'idea nasce da uno, si realizza insieme», con la sala piena.",
+      "Ha condotto Mirko Rocci, fisico della materia condensata, ideatore e curatore di Inno99, che in apertura ha spiegato l'idea degli aperitivi: le scoperte più grandi nascono davanti a una lavagna, un caffè o una birra, lontano dalle gerarchie.",
+      "Saluti della consigliera comunale dell'Aquila Claudia Pagliariccio, che ha ricordato la Masterclass nelle scuole, e del sindaco di Scoppito Loreto Lombardi, che ha chiesto un'innovazione capace di dare risposte alle amministrazioni e alle persone più fragili.",
+      "Ylenia Della Rocca ha presentato «Fare ricerca in Abruzzo»: la riprogrammazione cellulare imparata a Barcellona, la nuova linea cellulare ottenuta dalle staminali della gengiva e LEVsSLA, il progetto approvato dal comitato etico della Regione Abruzzo che studia le vescicole extracellulari nella SLA sporadica.",
+      "Marco Maria Gentile, oltre 35 anni nell'industria farmaceutica, ha spiegato la differenza tra idea, invenzione e innovazione e il peso crescente dell'intelligenza artificiale sulle competenze del futuro.",
+      "Intermezzo poetico-musicale di Marco Pace. Conclusioni di Federico Fioriti, co-ideatore di Inno99, con i progetti di due gruppi di ragazzi del servizio civile e l'annuncio che nel 2027 Inno99 sarà riproposto su scala regionale. Al termine l'Aperitivo dell'Innovazione offerto da Innovalley.",
+      "Il reel, le foto e il racconto sono su https://inno99.it/inno-talks/4/"
     ],
-    "img": "/img/inno-talks-4/serata-di-chiusura.jpg",
+    "img": "/img/inno-talks-4/serata/sala.jpg",
     "img_w": 1600,
     "img_h": 900,
-    "img_alt": "La locandina di Inno Talks #4, Nessuno innova da solo, venerdì 18 dicembre 2026 al Public Enemy, con Marco Maria Gentile e Ylenia Della Rocca",
-    "slides": [
-      {
-        "img": "/img/inno-talks-4-locandina-v6.webp",
-        "w": 1200,
-        "h": 1600,
-        "fit": "contain",
-        "alt": "La locandina di Inno Talks #4, Nessuno innova da solo, venerdì 18 dicembre 2026 al Public Enemy",
-        "titolo": "La locandina",
-        "testo": "Scaricala dalla pagina della serata."
-      },
-      {
-        "img": "/img/inno-talks-4/marco-maria-gentile.jpg",
-        "w": 600,
-        "h": 600,
-        "fit": "persona",
-        "alt": "Marco Maria Gentile, ospite speciale di Inno Talks #4",
-        "titolo": "Marco Maria Gentile",
-        "testo": "Ospite speciale, oltre 35 anni nell'industria farmaceutica. Presenta «Nessuno innova da solo»."
-      },
-      {
-        "img": "/img/inno-talks-4/ylenia-della-rocca.jpg",
-        "w": 600,
-        "h": 600,
-        "fit": "persona",
-        "alt": "Ylenia Della Rocca, ospite speciale di Inno Talks #4",
-        "titolo": "Ylenia Della Rocca",
-        "testo": "Ospite speciale, la professoressa universitaria più giovane d'Italia nel suo ambito. Presenta «Fare ricerca in Abruzzo»."
-      },
-      {
-        "img": "/img/inno-talks-3/mirko-rocci-speaker.jpg",
-        "w": 900,
-        "h": 1125,
-        "pos": "top",
-        "alt": "Mirko Rocci, moderatore della serata",
-        "titolo": "Mirko Rocci",
-        "testo": "Fisico della materia condensata, ideatore e curatore di Inno99, modera la serata."
-      },
-      {
-        "img": "/img/roberto-romanelli.jpg",
-        "w": 300,
-        "h": 300,
-        "fit": "persona",
-        "alt": "Roberto Romanelli, direttore generale del Tecnopolo d'Abruzzo",
-        "titolo": "Roberto Romanelli",
-        "testo": "Direttore generale del Tecnopolo d'Abruzzo."
-      }
-    ]
+    "img_alt": "Il pubblico ai tavoli del Public Enemy durante Inno Talks #4, la serata di chiusura del 2026"
   }
 ]

@@ -488,9 +488,10 @@ def numeri():
     for e in svolti:
         ospiti.update(e.get("ospiti", []))
     testate = {s["testata"] for s in STAMPA}
-    ultima = svolti[-1]
+    # la serata più affollata tra quelle con un conteggio (per la #4 il numero non c'è)
+    record = max((e.get("partecipanti", 0) for e in svolti), default=0)
     return {"serate": len(svolti), "ospiti": len(ospiti), "uscite": len(STAMPA),
-            "testate": len(testate), "partecipanti": ultima.get("partecipanti", 0)}
+            "testate": len(testate), "partecipanti": record}
 
 
 def comp_numeri(meta, args):
@@ -499,7 +500,7 @@ def comp_numeri(meta, args):
   <div class="stat"><span class="num" data-to="{n['serate']}">{n['serate']}</span><span class="lbl">serate realizzate</span></div>
   <div class="stat"><span class="num" data-to="{n['ospiti']}">{n['ospiti']}</span><span class="lbl">ospiti intervenuti</span></div>
   <div class="stat"><span class="num" data-to="{n['uscite']}">{n['uscite']}</span><span class="lbl">uscite sulla stampa</span></div>
-  <div class="stat"><span class="num" data-to="{n['partecipanti']}" data-suffix="+">{n['partecipanti']}+</span><span class="lbl">persone all'ultima serata</span></div>
+  <div class="stat"><span class="num" data-to="{n['partecipanti']}" data-suffix="+">{n['partecipanti']}+</span><span class="lbl">persone in una sola serata</span></div>
 </div>"""
 
 
