@@ -1,5 +1,19 @@
 [
   {
+    "id": "laquilablog-2026-12-20",
+    "evento": 4,
+    "testata": "L'Aquila Blog",
+    "tipo": "online",
+    "data": "2026-12-20",
+    "titolo": "Inno99, gli Aperitivi dell'Innovazione si estendono a tutto l'Abruzzo nel 2027",
+    "estratto": "Il racconto della serata di chiusura al Public Enemy, con oltre quaranta presenze, gli interventi di Ylenia Della Rocca e Marco Maria Gentile e l'annuncio di Inno99 su scala regionale nel 2027, anche nelle altre province abruzzesi.",
+    "url": "https://www.laquilablog.it/inno99-gli-aperitivi-dellinnovazione-si-estendono-a-tutto-labruzzo-nel-2027/",
+    "img": "/img/stampa/laquilablog-chiusura-dicembre.jpg",
+    "img_w": 960,
+    "img_h": 720,
+    "evidenza": true
+  },
+  {
     "id": "ilcentro-2026-11-21",
     "evento": 3,
     "testata": "Il Centro",
