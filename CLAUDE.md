@@ -12,7 +12,7 @@ Branch principale: `main`
 | `/chi-siamo/` | Missione, finalità, persone, Innovalley, sponsor Synergie Italia, FAQ |
 | `/inno-talks/` | Il format e il calendario delle serate |
 | `/inno-talks/N/` | Una pagina per ogni serata (racconto, ospiti, foto, stampa) |
-| `/inno-podcast/` | Inno Podcast, in arrivo a ottobre 2026 |
+| `/inno-podcast/` | Inno Podcast, in arrivo nel 2027 (nel 2026 solo Inno Talks) |
 | `/rassegna-stampa/` | Rassegna unica con filtri per serata e formato |
 | `/laquilive/` | L'app L'AquiLive (eventi dell'Aquila, sezione Inno99): pagina promozionale con i link a App Store e Google Play |
 | `/contatti/` | Come partecipare, stampa, collaborazioni |
@@ -67,6 +67,10 @@ da mobile, vedrebbero HTML nuovo con CSS/JS vecchi. Non serve più aggiornarlo a
 - **Dopo una serata**: metti la voce a `svolto`, crea la pagina della serata
   successiva (`inno-talks/N+1`) come `in-preparazione` copiando `06-inno-talks-3.html`,
   aggiorna i testi della home che citano "ottobre".
+- **Icona del sito (favicon)**: file veri nella radice (`favicon.ico`, `favicon.svg`,
+  `favicon-96x96.png`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `site.webmanifest`),
+  generati dal burst con `python tools/favicon.py`. Niente icone incorporate come data URI:
+  Google non le usa e nei risultati mostra il globo generico.
 - **Immagini**: in `img/` (sottocartelle per serata o per la stampa), nomi kebab-case.
 - **Anteprima**: server `inno99` in `.claude/launch.json` (porta 4319).
 
