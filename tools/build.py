@@ -252,7 +252,7 @@ def header(meta):
             </div>
           </div>
         </li>
-        <li><a class="menu-link" href="/inno-podcast/"{cur("podcast")}>Inno Podcast <span class="soon-pill">In arrivo</span></a></li>
+        <li><a class="menu-link" href="/inno-podcast/"{cur("podcast")}>Inno Podcast <span class="soon-pill">Dal 2027</span></a></li>
         <li><a class="menu-link" href="/rassegna-stampa/"{cur("stampa")}>Rassegna stampa</a></li>
         <li><a class="menu-link menu-app" href="/laquilive/"{cur("app")}><img src="/img/laquilive/icona.png" alt="" width="22" height="22" />L'AquiLive <span class="soon-pill app-pill">App</span></a></li>
       </ul>
@@ -289,7 +289,7 @@ def drawer(meta):
       <a class="dr-link" href="/inno-talks/"{cur("talks") if not ev_att else ""}>Inno Talks</a>
       <ul class="dr-events">{"".join(righe)}</ul>
     </div>
-    <a class="dr-link" href="/inno-podcast/"{cur("podcast")}>Inno Podcast <span class="soon-pill">In arrivo</span></a>
+    <a class="dr-link" href="/inno-podcast/"{cur("podcast")}>Inno Podcast <span class="soon-pill">Dal 2027</span></a>
     <a class="dr-link" href="/rassegna-stampa/"{cur("stampa")}>Rassegna stampa</a>
     <a class="dr-link" href="/laquilive/"{cur("app")}>L'AquiLive <span class="soon-pill app-pill">App</span></a>
     <a class="dr-link" href="/contatti/"{cur("contatti")}>Contatti</a>
@@ -676,8 +676,6 @@ ORG = {
     "email": "eventi@inno-valley.it",
     "telephone": "+39 328 829 5361",
 }
-FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E"
-           "%3Ccircle cx='50' cy='50' r='42' fill='%2322252C'/%3E%3Ccircle cx='50' cy='44' r='14' fill='%23E97B26'/%3E%3C/svg%3E")
 
 
 def head(meta):
@@ -723,7 +721,11 @@ def head(meta):
 <meta name="twitter:title" content="{a(meta.get("og_title", meta["title"]))}" />
 <meta name="twitter:description" content="{a(meta.get("og_description", meta["description"]))}" />
 <meta name="twitter:image" content="{SITE}{og}" />
-<link rel="icon" href="{FAVICON}" />
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
 <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="{ASSETS["styles.css"]}" />{player_css}
@@ -787,8 +789,8 @@ def llms(metas):
     """llms.txt, la scheda del sito per i motori di ricerca basati su IA, rigenerata dai dati."""
     r = ["# Inno99", "",
          "> Inno99 è il programma di Innovalley che porta la cultura dell'innovazione nei locali del centro storico "
-         "dell'Aquila, nell'anno di L'Aquila Capitale Italiana della Cultura 2026. Si articola in due verticali, "
-         "gli Inno Talks e Inno Podcast.", "",
+         "dell'Aquila, nell'anno di L'Aquila Capitale Italiana della Cultura 2026. Nel 2026 ha proposto gli Inno Talks, "
+         "gli Aperitivi dell'Innovazione. Nel 2027 diventa regionale e si aggiunge Inno Podcast.", "",
          "Inno99 è nato da un'idea di Mirko Rocci e Federico Fioriti per Innovalley Open Innovation Hub. Mirko Rocci, "
          "fisico, è ideatore e curatore del programma e conduce ogni serata. Sponsor unico del ciclo 2026 è Synergie Italia.",
          "", "## Pagine", ""]
@@ -819,7 +821,7 @@ def llms(metas):
         r.append("")
     r += ["## Inno Podcast", "",
           "La seconda verticale di Inno99. Gli ospiti degli Inno Talks intervistati da Mirko Rocci in formato podcast "
-          "professionale. I primi episodi arrivano a ottobre 2026. " + f"{SITE}/inno-podcast/", "",
+          "professionale. I primi episodi arrivano nel 2027. " + f"{SITE}/inno-podcast/", "",
           "## L'AquiLive, l'app con tutti gli eventi di Inno99", "",
           "L'AquiLive è l'app gratuita e senza pubblicità con tutti gli eventi dell'Aquila e provincia, ideata e costruita "
           "da Mirko Rocci. Dentro c'è una sezione dedicata a Inno99, tra i Servizi esclusivi, con gli appuntamenti degli "
