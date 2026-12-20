@@ -87,10 +87,11 @@ L'AquiLive è l'app gratuita e senza pubblicità con tutti gli eventi dell'Aquil
 
 ## Rassegna stampa
 
-23 uscite su 9 testate. Elenco completo con filtri su https://inno99.it/rassegna-stampa/
+24 uscite su 9 testate. Elenco completo con filtri su https://inno99.it/rassegna-stampa/
 
 ### Inno Talks #4 · Nessuno innova da solo
 - L'Aquila Blog (online, 20 dicembre 2026), *Inno99, gli Aperitivi dell'Innovazione si estendono a tutto l'Abruzzo nel 2027*. https://www.laquilablog.it/inno99-gli-aperitivi-dellinnovazione-si-estendono-a-tutto-labruzzo-nel-2027/
+- L'Aquila Blog (anteprima, 17 dicembre 2026), *Inno99, ultimo appuntamento del 2026*. https://www.laquilablog.it/inno99-ultimo-appuntamento-del-2026/
 
 ### Inno Talks #3 · Le imprese del Tecnopolo
 - Il Centro (cartaceo, 21 novembre 2026), *Il Tecnopolo punta su Mirko Rocci. Per lui un ruolo di guida scientifica*. https://inno99.it/img/stampa/il-centro-21-novembre-pagina.jpg

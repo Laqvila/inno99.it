@@ -14,6 +14,19 @@
     "evidenza": true
   },
   {
+    "id": "laquilablog-2026-12-17",
+    "evento": 4,
+    "testata": "L'Aquila Blog",
+    "tipo": "anteprima",
+    "data": "2026-12-17",
+    "titolo": "Inno99, ultimo appuntamento del 2026",
+    "estratto": "L'annuncio della serata che chiude il primo anno di Inno99, venerdì 18 dicembre al Public Enemy, con il tema «Nessuno innova da solo» e gli ospiti speciali Marco Maria Gentile e Ylenia Della Rocca.",
+    "url": "https://www.laquilablog.it/inno99-ultimo-appuntamento-del-2026/",
+    "img": "/img/stampa/laquilablog-annuncio-dicembre.jpg",
+    "img_w": 1200,
+    "img_h": 675
+  },
+  {
     "id": "ilcentro-2026-11-21",
     "evento": 3,
     "testata": "Il Centro",
