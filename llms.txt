@@ -87,10 +87,12 @@ L'AquiLive è l'app gratuita e senza pubblicità con tutti gli eventi dell'Aquil
 
 ## Rassegna stampa
 
-24 uscite su 9 testate. Elenco completo con filtri su https://inno99.it/rassegna-stampa/
+26 uscite su 9 testate. Elenco completo con filtri su https://inno99.it/rassegna-stampa/
 
 ### Inno Talks #4 · Nessuno innova da solo
+- AbruzzoSera (online, 21 dicembre 2026), *Inno99 e Aperitivi dell'Innovazione, Rocci e Fioriti annunciano la sfida regionale dopo un 2026 da tutto esaurito*. https://abruzzosera.it/attualita/inno99-e-aperitivi-dellinnovazione-rocci-e-fioriti-annunciano-la-sfida-regionale-dopo-un-2026-da-tutto-esaurito/
 - L'Aquila Blog (online, 20 dicembre 2026), *Inno99, gli Aperitivi dell'Innovazione si estendono a tutto l'Abruzzo nel 2027*. https://www.laquilablog.it/inno99-gli-aperitivi-dellinnovazione-si-estendono-a-tutto-labruzzo-nel-2027/
+- Espressione24 (online, 20 dicembre 2026), *Inno99 a L'Aquila chiude il primo anno con il tutto esaurito: nel 2027 gli Aperitivi dell'Innovazione diventano regionali*. https://www.espressione24.it/inno99-a-laquila-chiude-il-primo-anno-con-il-tutto-esaurito-nel-2027-gli-aperitivi-dellinnovazione-diventano-regionali/
 - L'Aquila Blog (anteprima, 17 dicembre 2026), *Inno99, ultimo appuntamento del 2026*. https://www.laquilablog.it/inno99-ultimo-appuntamento-del-2026/
 
 ### Inno Talks #3 · Le imprese del Tecnopolo

@@ -1,5 +1,31 @@
 [
   {
+    "id": "abruzzosera-2026-12-21",
+    "evento": 4,
+    "testata": "AbruzzoSera",
+    "tipo": "online",
+    "data": "2026-12-21",
+    "titolo": "Inno99 e Aperitivi dell'Innovazione, Rocci e Fioriti annunciano la sfida regionale dopo un 2026 da tutto esaurito",
+    "estratto": "Il racconto della serata di chiusura al Public Enemy e del primo anno di Inno99, dalle quattro serate agli interventi di Ylenia Della Rocca e Marco Maria Gentile, fino all'annuncio di Inno99 su scala regionale nel 2027.",
+    "url": "https://abruzzosera.it/attualita/inno99-e-aperitivi-dellinnovazione-rocci-e-fioriti-annunciano-la-sfida-regionale-dopo-un-2026-da-tutto-esaurito/",
+    "img": "/img/stampa/abruzzosera-chiusura-dicembre.jpg",
+    "img_w": 960,
+    "img_h": 720
+  },
+  {
+    "id": "espressione24-2026-12-20",
+    "evento": 4,
+    "testata": "Espressione24",
+    "tipo": "online",
+    "data": "2026-12-20",
+    "titolo": "Inno99 a L'Aquila chiude il primo anno con il tutto esaurito: nel 2027 gli Aperitivi dell'Innovazione diventano regionali",
+    "estratto": "Sala piena e oltre quaranta presenze al Public Enemy per l'ultimo Inno Talks del 2026, con le parole di Mirko Rocci, gli interventi di Ylenia Della Rocca e Marco Maria Gentile e la rotta del 2027 tracciata da Federico Fioriti.",
+    "url": "https://www.espressione24.it/inno99-a-laquila-chiude-il-primo-anno-con-il-tutto-esaurito-nel-2027-gli-aperitivi-dellinnovazione-diventano-regionali/",
+    "img": "/img/stampa/espressione24-chiusura-dicembre.jpg",
+    "img_w": 1200,
+    "img_h": 540
+  },
+  {
     "id": "laquilablog-2026-12-20",
     "evento": 4,
     "testata": "L'Aquila Blog",
