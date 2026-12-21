@@ -1,5 +1,21 @@
 [
   {
+    "id": "ilcentro-2026-12-21",
+    "evento": 4,
+    "testata": "Il Centro",
+    "tipo": "cartaceo",
+    "data": "2026-12-21",
+    "nota": "pagina 22, edizione dell'Aquila",
+    "titolo": "Inno99 chiude l'anno col pienone e lancia la svolta regionale",
+    "estratto": "Il racconto della serata di chiusura al Public Enemy, con oltre quaranta presenze, i saluti di Claudia Pagliariccio e Loreto Lombardi, gli interventi di Ylenia Della Rocca e Marco Maria Gentile e l'annuncio di Inno99 su scala regionale nel 2027.",
+    "url": "/img/stampa/il-centro-21-dicembre-pagina.jpg",
+    "cta": "Vedi l'articolo",
+    "img": "/img/stampa/il-centro-21-dicembre.jpg",
+    "img_w": 1600,
+    "img_h": 900,
+    "evidenza": true
+  },
+  {
     "id": "abruzzosera-2026-12-21",
     "evento": 4,
     "testata": "AbruzzoSera",
